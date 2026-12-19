@@ -1,0 +1,9 @@
+sku_id,product_family,category,generation,launch_date,unit_cost,selling_price,lead_time_months,monthly_holding_cost_per_unit,old_sku_id,new_sku_id,base_monthly_demand_simulation_parameter
+A24,Smartphone A,Smartphone,2024,2023-01-01,430,650,1,8.6,,A25,120
+A25,Smartphone A,Smartphone,2025,2024-01-01,520,780,1,10.4,A24,,145
+B24,Tablet B,Tablet,2024,2023-01-01,275,420,1,6.88,,B25,75
+B25,Tablet B,Tablet,2025,2024-01-01,340,510,1,8.5,B24,,92
+C24,Laptop C,Laptop,2024,2023-01-01,730,1050,1,13.14,,C25,42
+C25,Laptop C,Laptop,2025,2024-01-01,870,1250,1,15.66,C24,,55
+D24,Smartwatch D,Smartwatch,2024,2023-01-01,135,230,1,4.05,,D25,95
+D25,Smartwatch D,Smartwatch,2025,2024-01-01,175,290,1,5.25,D24,,118

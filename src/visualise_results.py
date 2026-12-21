@@ -11,6 +11,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Rectangle
+from matplotlib.path import Path as MplPath
 from matplotlib.ticker import FuncFormatter
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -62,6 +63,12 @@ def framework():
     def arrow(a,b):
         ax.add_patch(FancyArrowPatch(a,b,arrowstyle="-|>",mutation_scale=13,
                      color="#657d90",linewidth=1.3,shrinkA=3,shrinkB=3))
+    def routed_arrow(points):
+        # Draw the whole elbow as one path: no gaps at bends or clipped arrowheads.
+        path = MplPath(points, [MplPath.MOVETO] + [MplPath.LINETO] * (len(points) - 1))
+        ax.add_patch(FancyArrowPatch(path=path, arrowstyle="-|>", mutation_scale=13,
+                     color="#657d90", linewidth=1.3, capstyle="round",
+                     joinstyle="round", clip_on=False, zorder=1))
     box(.2,4.2,2.25,1.25,"Structured data","8 SKUs · 36 months\nDemand, stock, costs")
     box(.2,2.15,2.25,1.25,"External documents","100 synthetic reports\nPublication dates")
     box(3.0,4.2,2.35,1.25,"Historical forecast","3-month moving average\nInventory position")
@@ -78,12 +85,10 @@ def framework():
     arrow((8.3,2.775),(9,2.775))
     arrow((7.1,2.15),(7.1,1.6))
     # KG connects to risk inputs via a routed line (not the results box).
-    ax.plot([8.3,8.65,8.65],[.975,.975,2.47],color="#657d90",lw=1.3)
-    arrow((8.65,2.47),(9,2.47))
+    routed_arrow([(8.34,.975),(8.65,.975),(8.65,2.47),(8.96,2.47)])
     arrow((10.4,3.4),(10.4,4.2))
     # Route decision-policy outputs around the risk-input box.
-    ax.plot([11.8,11.94,11.94],[4.825,4.825,.975],color="#657d90",lw=1.3)
-    arrow((11.94,.975),(11.8,.975))
+    routed_arrow([(11.84,4.825),(12.18,4.825),(12.18,.975),(11.84,.975)])
     ax.text(.2,5.94,"Lifecycle-aware inventory decision framework",fontsize=16,weight="bold")
     ax.text(.2,5.67,"All three models use the same rule-based policy and common synthetic demand.",fontsize=10)
     ax.text(.2,.05,"Ground truth is reserved for evaluation; it is not an input to the inventory policy.",fontsize=9,color="#536778")

@@ -1,0 +1,101 @@
+document_id,affected_sku,related_sku,signal_type,impact_direction,signal_strength,evidence,scenario_category,event_status
+DOC001,A24,,none,neutral,unknown,A24 is now available in the simulated smartphone portfolio; the announcement lists no demand forecast or lifecycle risk.,announcement,confirmed_launch
+DOC002,B24,,none,neutral,unknown,B24 is now introduced to the simulated tablet range; the release notice provides no forecast of future demand.,announcement,confirmed_launch
+DOC003,C24,,none,neutral,unknown,C24 is now part of the simulated laptop catalogue; no substitution or technology-age risk is described.,announcement,confirmed_launch
+DOC004,D24,,none,neutral,unknown,"D24 is introduced in the simulated smartwatch range, with no estimate of its subsequent market performance.",announcement,confirmed_launch
+DOC005,C24,,none,neutral,unknown,The C24 guide explains keyboard shortcuts and how to adjust screen brightness.,neutral,not_applicable
+DOC006,A24,,none,neutral,unknown,The A24 display shelf is being moved closer to the checkout area; the notice reports no customer preference changes.,neutral,not_applicable
+DOC007,B24,,none,neutral,unknown,The B24 charging guide describes the connector and how to check battery status.,neutral,not_applicable
+DOC008,D24,,none,neutral,unknown,The D24 guide describes how to adjust the strap for a comfortable fit.,neutral,not_applicable
+DOC009,A24,,obsolescence,negative,weak,"A24 remains a regularly stocked handset, though some shoppers describe its specifications as less appealing than newer technology.",obsolescence,reported_signal
+DOC010,C24,,obsolescence,negative,weak,C24 specifications show a mild loss of appeal among shoppers interested in newer computing technology.,obsolescence,reported_signal
+DOC011,B24,,obsolescence,negative,weak,"A few shoppers consider B24 less modern than alternative technology, suggesting a weak age-related demand effect.",obsolescence,reported_signal
+DOC012,D24,,obsolescence,negative,weak,"Some customers regard the D24 feature set as less modern, suggesting weak age-related pressure on demand.",obsolescence,reported_signal
+DOC013,A24,A25,cannibalisation,negative,unknown,"A25 is scheduled for a January release, and retail commentary anticipates that some prospective A24 buyers may switch to the successor.",announcement,planned_launch
+DOC014,B24,B25,cannibalisation,negative,unknown,"The B25 tablet is planned for January, with observers anticipating that some customers who would buy B24 may instead wait for the newer model.",announcement,planned_launch
+DOC015,C24,C25,cannibalisation,negative,unknown,"The planned January launch of C25 may redirect some demand from C24, although the size of any effect is not yet known.",announcement,planned_launch
+DOC016,D24,D25,cannibalisation,negative,unknown,"D25 is expected in January, and the announcement suggests that some customers considering D24 could switch to the successor.",announcement,planned_launch
+DOC017,A24,A25,cannibalisation,negative,unknown,"A25 has entered the smartphone range, and the announcement expects customers comparing both generations to redirect some potential A24 purchases toward A25.",announcement,confirmed_launch_expected_impact
+DOC018,B24,B25,cannibalisation,negative,unknown,"B25 is officially introduced, with the release commentary expecting some buyers to choose it in place of B24.",announcement,confirmed_launch_expected_impact
+DOC019,C24,C25,cannibalisation,negative,unknown,"The release of C25 is announced today, and market commentary anticipates substitution away from C24 without quantifying the effect.",announcement,confirmed_launch_expected_impact
+DOC020,D24,D25,cannibalisation,negative,unknown,"The new D25 is officially available, and observers anticipate that some existing D24 purchase interest will migrate to D25.",announcement,confirmed_launch_expected_impact
+DOC021,A24,A25,cannibalisation,negative,moderate,Retail observers report that A25 is drawing a meaningful share of demand away from A24.,cannibalisation,reported_signal
+DOC022,D24,D25,cannibalisation,negative,moderate,"D25 is drawing a meaningful portion of demand away from D24, producing moderate substitution.",cannibalisation,reported_signal
+DOC023,C24,C25,cannibalisation,negative,moderate,C25 is drawing a meaningful share of potential C24 demand toward the newer generation.,cannibalisation,reported_signal
+DOC024,B24,B25,cannibalisation,negative,moderate,"B25 is taking a meaningful share of potential B24 purchases, suggesting moderate cannibalisation.",cannibalisation,reported_signal
+DOC025,A24,A25,cannibalisation,negative,moderate,"Customers increasingly choose A25 over A24, producing a moderate substitution effect on the older handset.",cannibalisation,reported_signal
+DOC026,C24,C25,cannibalisation,negative,moderate,Retail observers identify moderate substitution from C24 to C25 when prospective buyers compare the generation options.,cannibalisation,reported_signal
+DOC027,B24,B25,cannibalisation,negative,moderate,Retail staff report a moderate shift from B24 to B25 when buyers compare the two generations.,cannibalisation,reported_signal
+DOC028,D24,D25,cannibalisation,negative,moderate,A moderate share of customers considering D24 now select D25 instead.,cannibalisation,reported_signal
+DOC029,B24,,obsolescence,negative,weak,"B24 is beginning to look dated to some customers, creating a mild loss of product appeal.",obsolescence,reported_signal
+DOC030,C24,,obsolescence,negative,weak,"A small group of buyers finds C24 less suited to evolving technology requirements, suggesting weak obsolescence pressure.",obsolescence,reported_signal
+DOC031,A24,A25,cannibalisation,negative,moderate,"A meaningful portion of former A24 shoppers now prefer A25, according to simulated retail commentary.",cannibalisation,reported_signal
+DOC032,D24,,obsolescence,negative,weak,D24 is showing a mild decline in technological relevance as wearable capabilities evolve.,obsolescence,reported_signal
+DOC033,A24,,obsolescence,negative,weak,The A24 hardware is showing a mild decline in relevance as newer device capabilities become more familiar to customers.,obsolescence,reported_signal
+DOC034,C24,C25,cannibalisation,negative,moderate,C25 is winning a moderate share of purchases that could otherwise have gone to C24.,cannibalisation,reported_signal
+DOC035,C25,,none,neutral,unknown,The C25 service guide shows where customers can find the device serial number.,neutral,not_applicable
+DOC036,B24,B25,cannibalisation,negative,moderate,B25 continues to divert a moderate amount of demand that otherwise would have gone to B24.,cannibalisation,reported_signal
+DOC037,A25,,none,neutral,unknown,The A25 guide explains how to configure accessibility options and pair a device with a wireless headset.,neutral,not_applicable
+DOC038,D24,D25,cannibalisation,negative,moderate,D25 continues to redirect a moderate amount of potential D24 demand to the new generation.,cannibalisation,reported_signal
+DOC039,B25,,none,neutral,unknown,B25 collection orders will be handled at a separate counter; no demand implications are reported.,neutral,not_applicable
+DOC040,A24,A25,cannibalisation,negative,moderate,"A25 continues to divert a moderate share of demand from A24, although price-sensitive buyers remain interested in the older handset.",cannibalisation,reported_signal
+DOC041,D25,,none,neutral,unknown,The D25 help page describes how to pair the watch with a compatible device.,neutral,not_applicable
+DOC042,C24,C25,cannibalisation,negative,moderate,"C24 attracts value-oriented shoppers, but C25 continues to divert a moderate portion of its potential demand.",cannibalisation,reported_signal
+DOC043,A24,,obsolescence,negative,moderate,Retail observers describe a moderate decline in interest in A24 because its technology is becoming dated.,obsolescence,reported_signal
+DOC044,B24,,obsolescence,negative,moderate,B24 faces a moderate decline in technological relevance as consumer expectations for tablet capabilities increase.,obsolescence,reported_signal
+DOC045,D24,D25,cannibalisation,negative,moderate,"D24 continues to attract budget shoppers, although D25 moderately cannibalises its potential demand.",cannibalisation,reported_signal
+DOC046,C24,,obsolescence,negative,moderate,The ageing technology of C24 is creating a moderate disadvantage in customer purchase consideration.,obsolescence,reported_signal
+DOC047,D24,,obsolescence,negative,moderate,D24 faces moderate demand pressure from its ageing technology rather than a documented end-of-support event.,obsolescence,reported_signal
+DOC048,B24,B25,cannibalisation,negative,moderate,"The B24 budget segment survives, but B25 is moderately cannibalising its wider customer base.",cannibalisation,reported_signal
+DOC049,A24,A25,cannibalisation,mixed,unknown,"One retailer says A25 is diverting A24 buyers, while another reports no clear substitution; the evidence is inconclusive.",ambiguous,conflicting_evidence
+DOC050,C24,C25,cannibalisation,mixed,unknown,"One simulated retailer sees C25 replacing C24 purchases, but another sees no material change; the substitution effect is unresolved.",ambiguous,conflicting_evidence
+DOC051,D24,D25,cannibalisation,mixed,unknown,"One outlet reports D25 diverting D24 buyers, while another finds no noticeable substitution; the net effect is uncertain.",ambiguous,conflicting_evidence
+DOC052,A24,A25,cannibalisation,negative,moderate,A moderate shift in purchasing preferences from A24 toward A25 is reported in the simulated handset market.,cannibalisation,reported_signal
+DOC053,C24,C25,cannibalisation,negative,moderate,Demand for C24 is moderately reduced by buyers choosing the C25 successor.,cannibalisation,reported_signal
+DOC054,B24,B25,cannibalisation,mixed,unknown,"Some stores report B25 replacing B24 purchases, while others see unchanged buyer preferences; no overall direction is established.",ambiguous,conflicting_evidence
+DOC055,B24,B25,cannibalisation,negative,moderate,"Observers report meaningful, moderate substitution of B25 for B24 without suggesting complete displacement.",cannibalisation,reported_signal
+DOC056,D24,D25,cannibalisation,negative,moderate,Retail commentary indicates moderate substitution of D25 for D24.,cannibalisation,reported_signal
+DOC057,A24,,obsolescence,negative,moderate,"Shoppers increasingly regard A24 features as dated, creating a moderate risk of reduced demand for the model.",obsolescence,reported_signal
+DOC058,C24,,obsolescence,negative,moderate,Retail commentary identifies moderate obsolescence exposure for C24 because the model's specifications are becoming dated.,obsolescence,reported_signal
+DOC059,B24,,obsolescence,negative,moderate,Observers describe a moderate risk of weaker demand for B24 as its specifications age.,obsolescence,reported_signal
+DOC060,D24,,obsolescence,negative,moderate,The older D24 feature set is moderately reducing its market attractiveness.,obsolescence,reported_signal
+DOC061,A24,A25,cannibalisation,negative,moderate,A25 is still replacing A24 in a meaningful share of customer purchase decisions; the substitution effect remains moderate.,cannibalisation,reported_signal
+DOC062,C24,C25,cannibalisation,negative,moderate,C25 continues to replace C24 in a meaningful but not complete share of purchase decisions.,cannibalisation,reported_signal
+DOC063,B24,,none,neutral,unknown,B24 invoices now display the item reference on a separate line.,neutral,not_applicable
+DOC064,C24,,obsolescence,negative,moderate,C24 remains useful but suffers a moderate loss of appeal as expectations for computing capability rise.,obsolescence,reported_signal
+DOC065,D24,D25,cannibalisation,negative,moderate,D25 continues to capture a moderate portion of purchases that might otherwise have gone to D24.,cannibalisation,reported_signal
+DOC066,B24,B25,cannibalisation,negative,moderate,A moderate portion of B24 purchase intentions is being redirected to B25.,cannibalisation,reported_signal
+DOC067,A24,,obsolescence,negative,moderate,A24 faces a moderate decline in consumer appeal as expectations for smartphone capabilities evolve.,obsolescence,reported_signal
+DOC068,D24,,obsolescence,negative,moderate,"D24 remains functional, but observers see a moderate loss of appeal as wearable technology expectations rise.",obsolescence,reported_signal
+DOC069,B24,,obsolescence,negative,moderate,The ageing features of B24 are moderately reducing its attractiveness for shoppers seeking more current technology.,obsolescence,reported_signal
+DOC070,A24,,none,neutral,unknown,The A24 accessory packaging has a revised barcode position; no sales or lifecycle information is provided.,neutral,not_applicable
+DOC071,C24,,none,neutral,unknown,The C24 returns desk requires an original receipt when checking order details.,neutral,not_applicable
+DOC072,D24,,none,neutral,unknown,The D24 packaging label has been reformatted to display the item identifier more clearly.,neutral,not_applicable
+DOC073,A24,,obsolescence,negative,moderate,Retail commentary identifies a moderate risk that ageing A24 technology will make stock harder to sell at existing prices.,obsolescence,reported_signal
+DOC074,D24,,obsolescence,negative,moderate,The dated capabilities of D24 create a moderate risk that remaining units will sell more slowly.,obsolescence,reported_signal
+DOC075,B24,,obsolescence,negative,moderate,Retail observers identify moderate obsolescence exposure for unsold B24 stock because its technology is ageing.,obsolescence,reported_signal
+DOC076,C24,,obsolescence,negative,moderate,Observers report moderate age-related demand pressure on C24 as its technology becomes less current.,obsolescence,reported_signal
+DOC077,A24,A25,cannibalisation,negative,moderate,"A24 retains a customer segment, but A25 continues to take a moderate portion of its potential demand.",cannibalisation,reported_signal
+DOC078,C24,C25,cannibalisation,negative,moderate,Retail observations suggest moderate ongoing substitution from C24 toward C25.,cannibalisation,reported_signal
+DOC079,B24,B25,cannibalisation,negative,moderate,B25 remains a moderate source of lost potential sales for B24 as customers select the successor.,cannibalisation,reported_signal
+DOC080,D24,D25,cannibalisation,negative,moderate,A moderate portion of D24 purchase interest is redirected toward D25 in the simulated retail environment.,cannibalisation,reported_signal
+DOC081,C24,,obsolescence,mixed,unknown,"Reviewers disagree over whether C24's ageing specifications reduce its appeal, and no net demand impact is established.",ambiguous,conflicting_evidence
+DOC082,A24,,obsolescence,mixed,unknown,"Some observers call A24 technologically dated, but others say its features remain sufficient for their customers; the net impact is unclear.",ambiguous,conflicting_evidence
+DOC083,B24,,obsolescence,mixed,unknown,"One review describes B24 as outdated, while another finds it competitive for basic tasks; the effect on demand remains uncertain.",ambiguous,conflicting_evidence
+DOC084,D24,,obsolescence,mixed,unknown,"Some observers describe D24 features as dated, while others report continued satisfaction; the net technology-related demand effect is unclear.",ambiguous,conflicting_evidence
+DOC085,C24,,obsolescence,negative,moderate,The dated capabilities of C24 generate a moderate risk of slower stock turnover.,obsolescence,reported_signal
+DOC086,A24,,obsolescence,negative,moderate,The A24 is increasingly perceived as dated; observers identify a moderate obsolescence risk rather than a confirmed withdrawal.,obsolescence,reported_signal
+DOC087,D24,,obsolescence,negative,moderate,D24 is experiencing moderate obsolescence pressure as its technology becomes less contemporary.,obsolescence,reported_signal
+DOC088,B24,,obsolescence,negative,moderate,"B24 still meets basic needs, but its dated capabilities are causing a moderate loss of broad consumer appeal.",obsolescence,reported_signal
+DOC089,C25,,none,neutral,unknown,The C25 guide describes how users can adjust sleep settings.,neutral,not_applicable
+DOC090,B25,,none,neutral,unknown,The B25 user guide describes how to rotate the display and lock its orientation.,neutral,not_applicable
+DOC091,A25,,none,neutral,unknown,Customers collecting A25 orders should show an order reference at the service counter.,neutral,not_applicable
+DOC092,D25,,none,neutral,unknown,The D25 guide explains how to select a display layout and adjust notifications.,neutral,not_applicable
+DOC093,A24,A25,cannibalisation,negative,moderate,Retail reviewers indicate moderate ongoing demand substitution from A24 to A25.,cannibalisation,reported_signal
+DOC094,C24,C25,cannibalisation,negative,moderate,The newer C25 remains a moderate source of lost potential demand for C24.,cannibalisation,reported_signal
+DOC095,B24,B25,cannibalisation,negative,moderate,"B24 and B25 continue to overlap in target buyers, with moderate substitution favouring B25.",cannibalisation,reported_signal
+DOC096,D24,D25,cannibalisation,negative,moderate,"D24 retains some sales opportunities, but D25 continues to exert moderate cannibalisation pressure.",cannibalisation,reported_signal
+DOC097,A24,,obsolescence,negative,moderate,"A24 has a moderate technology-related demand disadvantage, although a segment of shoppers still considers it adequate.",obsolescence,reported_signal
+DOC098,C24,,obsolescence,negative,moderate,"C24 faces a moderate technology-driven decline in market appeal, though its practical usefulness has not disappeared.",obsolescence,reported_signal
+DOC099,B24,,obsolescence,negative,moderate,A moderate technology-driven decline in B24 demand is reported; no formal end-of-support date is given.,obsolescence,reported_signal
+DOC100,D24,,obsolescence,negative,moderate,D24 retains a niche audience but shows a moderate technology-related decline in broader market appeal.,obsolescence,reported_signal

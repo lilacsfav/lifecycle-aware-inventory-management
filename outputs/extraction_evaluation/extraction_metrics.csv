@@ -1,0 +1,10 @@
+scope,signal_type,TP,FP,FN,precision,recall,f1,gold_support
+conditional_signal_type,cannibalisation,28,0,0,1.0,1.0,1.0,28
+conditional_negative_risk,cannibalisation,28,0,0,1.0,1.0,1.0,28
+end_to_end_negative_risk,cannibalisation,28,1,12,0.9655172413793104,0.7,0.8115942028985508,40
+conditional_signal_type,obsolescence,20,0,0,1.0,1.0,1.0,20
+conditional_negative_risk,obsolescence,20,0,0,1.0,1.0,1.0,20
+end_to_end_negative_risk,obsolescence,20,0,12,1.0,0.625,0.7692307692307693,32
+conditional_signal_type,micro,48,0,0,1.0,1.0,1.0,48
+conditional_negative_risk,micro,48,0,0,1.0,1.0,1.0,48
+end_to_end_negative_risk,micro,48,1,24,0.9795918367346939,0.6666666666666666,0.793388429752066,72

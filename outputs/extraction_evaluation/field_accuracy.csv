@@ -1,0 +1,7 @@
+field,correct,total,accuracy
+affected_sku,57,57,1.0
+related_sku,57,57,1.0
+signal_type,57,57,1.0
+impact_direction,57,57,1.0
+signal_strength,49,57,0.8596491228070176
+all_five_fields,49,57,0.8596491228070176

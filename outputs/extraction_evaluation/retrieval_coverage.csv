@@ -1,0 +1,6 @@
+signal_type,annotated_pairs,retrieved_pairs,missed_pairs,coverage
+cannibalisation,44,28,16,0.6363636363636364
+obsolescence,36,20,16,0.5555555555555556
+all_lifecycle,80,48,32,0.6
+none,20,9,11,0.45
+all_documents,100,57,43,0.57

@@ -1,0 +1,713 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d16" for="edge" attr.name="strength" attr.type="double" />
+  <key id="d15" for="edge" attr.name="evidence" attr.type="string" />
+  <key id="d14" for="edge" attr.name="as_of_date" attr.type="string" />
+  <key id="d13" for="edge" attr.name="publication_date" attr.type="string" />
+  <key id="d12" for="edge" attr.name="available_from" attr.type="string" />
+  <key id="d11" for="edge" attr.name="relation" attr.type="string" />
+  <key id="d10" for="node" attr.name="signal_type" attr.type="string" />
+  <key id="d9" for="node" attr.name="title" attr.type="string" />
+  <key id="d8" for="node" attr.name="text" attr.type="string" />
+  <key id="d7" for="node" attr.name="publication_date" attr.type="string" />
+  <key id="d6" for="node" attr.name="document_id" attr.type="string" />
+  <key id="d5" for="node" attr.name="name" attr.type="string" />
+  <key id="d4" for="node" attr.name="launch_date" attr.type="string" />
+  <key id="d3" for="node" attr.name="generation" attr.type="string" />
+  <key id="d2" for="node" attr.name="family" attr.type="string" />
+  <key id="d1" for="node" attr.name="sku" attr.type="string" />
+  <key id="d0" for="node" attr.name="node_type" attr.type="string" />
+  <graph edgedefault="directed">
+    <node id="SKU:A24">
+      <data key="d0">sku</data>
+      <data key="d1">A24</data>
+      <data key="d2">Smartphone A</data>
+      <data key="d3">2024</data>
+      <data key="d4">2023-01-01</data>
+    </node>
+    <node id="FAMILY:Smartphone A">
+      <data key="d0">product_family</data>
+      <data key="d5">Smartphone A</data>
+    </node>
+    <node id="SKU:A25">
+      <data key="d0">sku</data>
+      <data key="d1">A25</data>
+      <data key="d2">Smartphone A</data>
+      <data key="d3">2025</data>
+      <data key="d4">2024-01-01</data>
+    </node>
+    <node id="SKU:B24">
+      <data key="d0">sku</data>
+      <data key="d1">B24</data>
+      <data key="d2">Tablet B</data>
+      <data key="d3">2024</data>
+      <data key="d4">2023-01-01</data>
+    </node>
+    <node id="FAMILY:Tablet B">
+      <data key="d0">product_family</data>
+      <data key="d5">Tablet B</data>
+    </node>
+    <node id="SKU:B25">
+      <data key="d0">sku</data>
+      <data key="d1">B25</data>
+      <data key="d2">Tablet B</data>
+      <data key="d3">2025</data>
+      <data key="d4">2024-01-01</data>
+    </node>
+    <node id="SKU:C24">
+      <data key="d0">sku</data>
+      <data key="d1">C24</data>
+      <data key="d2">Laptop C</data>
+      <data key="d3">2024</data>
+      <data key="d4">2023-01-01</data>
+    </node>
+    <node id="FAMILY:Laptop C">
+      <data key="d0">product_family</data>
+      <data key="d5">Laptop C</data>
+    </node>
+    <node id="SKU:C25">
+      <data key="d0">sku</data>
+      <data key="d1">C25</data>
+      <data key="d2">Laptop C</data>
+      <data key="d3">2025</data>
+      <data key="d4">2024-01-01</data>
+    </node>
+    <node id="SKU:D24">
+      <data key="d0">sku</data>
+      <data key="d1">D24</data>
+      <data key="d2">Smartwatch D</data>
+      <data key="d3">2024</data>
+      <data key="d4">2023-01-01</data>
+    </node>
+    <node id="FAMILY:Smartwatch D">
+      <data key="d0">product_family</data>
+      <data key="d5">Smartwatch D</data>
+    </node>
+    <node id="SKU:D25">
+      <data key="d0">sku</data>
+      <data key="d1">D25</data>
+      <data key="d2">Smartwatch D</data>
+      <data key="d3">2025</data>
+      <data key="d4">2024-01-01</data>
+    </node>
+    <node id="DOC:DOC001">
+      <data key="d0">document</data>
+      <data key="d6">DOC001</data>
+      <data key="d7">2023-01-01</data>
+      <data key="d8">A24 is now available in the simulated smartphone portfolio; the announcement lists no demand forecast or lifecycle risk.</data>
+      <data key="d9">A24 enters the smartphone range</data>
+    </node>
+    <node id="DOC:DOC002">
+      <data key="d0">document</data>
+      <data key="d6">DOC002</data>
+      <data key="d7">2023-01-01</data>
+      <data key="d8">B24 is now introduced to the simulated tablet range; the release notice provides no forecast of future demand.</data>
+      <data key="d9">B24 joins the tablet portfolio</data>
+    </node>
+    <node id="DOC:DOC003">
+      <data key="d0">document</data>
+      <data key="d6">DOC003</data>
+      <data key="d7">2023-01-01</data>
+      <data key="d8">C24 is now part of the simulated laptop catalogue; no substitution or technology-age risk is described.</data>
+      <data key="d9">C24 launch announcement</data>
+    </node>
+    <node id="DOC:DOC004">
+      <data key="d0">document</data>
+      <data key="d6">DOC004</data>
+      <data key="d7">2023-01-01</data>
+      <data key="d8">D24 is introduced in the simulated smartwatch range, with no estimate of its subsequent market performance.</data>
+      <data key="d9">D24 appears in wearable catalogue</data>
+    </node>
+    <node id="DOC:DOC005">
+      <data key="d0">document</data>
+      <data key="d6">DOC005</data>
+      <data key="d7">2023-02-20</data>
+      <data key="d8">The C24 guide explains keyboard shortcuts and how to adjust screen brightness.</data>
+      <data key="d9">Laptop keyboard instructions</data>
+    </node>
+    <node id="DOC:DOC006">
+      <data key="d0">document</data>
+      <data key="d6">DOC006</data>
+      <data key="d7">2023-03-08</data>
+      <data key="d8">The A24 display shelf is being moved closer to the checkout area; the notice reports no customer preference changes.</data>
+      <data key="d9">Display arrangement revised</data>
+    </node>
+    <node id="DOC:DOC007">
+      <data key="d0">document</data>
+      <data key="d6">DOC007</data>
+      <data key="d7">2023-04-12</data>
+      <data key="d8">The B24 charging guide describes the connector and how to check battery status.</data>
+      <data key="d9">Tablet charging guide</data>
+    </node>
+    <node id="DOC:DOC008">
+      <data key="d0">document</data>
+      <data key="d6">DOC008</data>
+      <data key="d7">2023-05-10</data>
+      <data key="d8">The D24 guide describes how to adjust the strap for a comfortable fit.</data>
+      <data key="d9">Watch strap adjustment</data>
+    </node>
+    <node id="DOC:DOC009">
+      <data key="d0">document</data>
+      <data key="d6">DOC009</data>
+      <data key="d7">2023-10-16</data>
+      <data key="d8">A24 remains a regularly stocked handset, though some shoppers describe its specifications as less appealing than newer technology.</data>
+      <data key="d9">Interest in the established handset</data>
+    </node>
+    <node id="DOC:DOC010">
+      <data key="d0">document</data>
+      <data key="d6">DOC010</data>
+      <data key="d7">2023-10-30</data>
+      <data key="d8">C24 specifications show a mild loss of appeal among shoppers interested in newer computing technology.</data>
+      <data key="d9">Laptop specifications begin to age</data>
+    </node>
+    <node id="DOC:DOC011">
+      <data key="d0">document</data>
+      <data key="d6">DOC011</data>
+      <data key="d7">2023-11-02</data>
+      <data key="d8">A few shoppers consider B24 less modern than alternative technology, suggesting a weak age-related demand effect.</data>
+      <data key="d9">Tablet feature expectations</data>
+    </node>
+    <node id="DOC:DOC012">
+      <data key="d0">document</data>
+      <data key="d6">DOC012</data>
+      <data key="d7">2023-11-13</data>
+      <data key="d8">Some customers regard the D24 feature set as less modern, suggesting weak age-related pressure on demand.</data>
+      <data key="d9">Wearable expectations evolve</data>
+    </node>
+    <node id="DOC:DOC013">
+      <data key="d0">document</data>
+      <data key="d6">DOC013</data>
+      <data key="d7">2023-12-11</data>
+      <data key="d8">A25 is scheduled for a January release, and retail commentary anticipates that some prospective A24 buyers may switch to the successor.</data>
+      <data key="d9">A25 preview signals future substitution</data>
+    </node>
+    <node id="DOC:DOC014">
+      <data key="d0">document</data>
+      <data key="d6">DOC014</data>
+      <data key="d7">2023-12-14</data>
+      <data key="d8">The B25 tablet is planned for January, with observers anticipating that some customers who would buy B24 may instead wait for the newer model.</data>
+      <data key="d9">Upcoming B25 tablet preview</data>
+    </node>
+    <node id="DOC:DOC015">
+      <data key="d0">document</data>
+      <data key="d6">DOC015</data>
+      <data key="d7">2023-12-18</data>
+      <data key="d8">The planned January launch of C25 may redirect some demand from C24, although the size of any effect is not yet known.</data>
+      <data key="d9">C25 notebook release preview</data>
+    </node>
+    <node id="DOC:DOC016">
+      <data key="d0">document</data>
+      <data key="d6">DOC016</data>
+      <data key="d7">2023-12-20</data>
+      <data key="d8">D25 is expected in January, and the announcement suggests that some customers considering D24 could switch to the successor.</data>
+      <data key="d9">D25 wearable launch preview</data>
+    </node>
+    <node id="DOC:DOC017">
+      <data key="d0">document</data>
+      <data key="d6">DOC017</data>
+      <data key="d7">2024-01-01</data>
+      <data key="d8">A25 has entered the smartphone range, and the announcement expects customers comparing both generations to redirect some potential A24 purchases toward A25.</data>
+      <data key="d9">A25 officially launches</data>
+    </node>
+    <node id="DOC:DOC018">
+      <data key="d0">document</data>
+      <data key="d6">DOC018</data>
+      <data key="d7">2024-01-01</data>
+      <data key="d8">B25 is officially introduced, with the release commentary expecting some buyers to choose it in place of B24.</data>
+      <data key="d9">B25 becomes available</data>
+    </node>
+    <node id="DOC:DOC019">
+      <data key="d0">document</data>
+      <data key="d6">DOC019</data>
+      <data key="d7">2024-01-01</data>
+      <data key="d8">The release of C25 is announced today, and market commentary anticipates substitution away from C24 without quantifying the effect.</data>
+      <data key="d9">C25 enters the laptop range</data>
+    </node>
+    <node id="DOC:DOC020">
+      <data key="d0">document</data>
+      <data key="d6">DOC020</data>
+      <data key="d7">2024-01-01</data>
+      <data key="d8">The new D25 is officially available, and observers anticipate that some existing D24 purchase interest will migrate to D25.</data>
+      <data key="d9">D25 smartwatch released</data>
+    </node>
+    <node id="DOC:DOC021">
+      <data key="d0">document</data>
+      <data key="d6">DOC021</data>
+      <data key="d7">2024-01-22</data>
+      <data key="d8">Retail observers report that A25 is drawing a meaningful share of demand away from A24.</data>
+      <data key="d9">Successor attracts buyers</data>
+    </node>
+    <node id="DOC:DOC022">
+      <data key="d0">document</data>
+      <data key="d6">DOC022</data>
+      <data key="d7">2024-01-24</data>
+      <data key="d8">D25 is drawing a meaningful portion of demand away from D24, producing moderate substitution.</data>
+      <data key="d9">Updated wearable attracts existing shoppers</data>
+    </node>
+    <node id="DOC:DOC023">
+      <data key="d0">document</data>
+      <data key="d6">DOC023</data>
+      <data key="d7">2024-01-25</data>
+      <data key="d8">C25 is drawing a meaningful share of potential C24 demand toward the newer generation.</data>
+      <data key="d9">Laptop customers consider successor</data>
+    </node>
+    <node id="DOC:DOC024">
+      <data key="d0">document</data>
+      <data key="d6">DOC024</data>
+      <data key="d7">2024-01-26</data>
+      <data key="d8">B25 is taking a meaningful share of potential B24 purchases, suggesting moderate cannibalisation.</data>
+      <data key="d9">Tablet successor draws attention</data>
+    </node>
+    <node id="DOC:DOC025">
+      <data key="d0">document</data>
+      <data key="d6">DOC025</data>
+      <data key="d7">2024-02-14</data>
+      <data key="d8">Customers increasingly choose A25 over A24, producing a moderate substitution effect on the older handset.</data>
+      <data key="d9">Buyers compare handset generations</data>
+    </node>
+    <node id="DOC:DOC026">
+      <data key="d0">document</data>
+      <data key="d6">DOC026</data>
+      <data key="d7">2024-02-29</data>
+      <data key="d8">Retail observers identify moderate substitution from C24 to C25 when prospective buyers compare the generation options.</data>
+      <data key="d9">Comparison purchases favour C25</data>
+    </node>
+    <node id="DOC:DOC027">
+      <data key="d0">document</data>
+      <data key="d6">DOC027</data>
+      <data key="d7">2024-03-06</data>
+      <data key="d8">Retail staff report a moderate shift from B24 to B25 when buyers compare the two generations.</data>
+      <data key="d9">Tablet shoppers favour updated model</data>
+    </node>
+    <node id="DOC:DOC028">
+      <data key="d0">document</data>
+      <data key="d6">DOC028</data>
+      <data key="d7">2024-03-12</data>
+      <data key="d8">A moderate share of customers considering D24 now select D25 instead.</data>
+      <data key="d9">Watch comparison favours successor</data>
+    </node>
+    <node id="DOC:DOC029">
+      <data key="d0">document</data>
+      <data key="d6">DOC029</data>
+      <data key="d7">2024-03-27</data>
+      <data key="d8">B24 is beginning to look dated to some customers, creating a mild loss of product appeal.</data>
+      <data key="d9">Tablet capabilities evolve</data>
+    </node>
+    <node id="DOC:DOC030">
+      <data key="d0">document</data>
+      <data key="d6">DOC030</data>
+      <data key="d7">2024-04-04</data>
+      <data key="d8">A small group of buyers finds C24 less suited to evolving technology requirements, suggesting weak obsolescence pressure.</data>
+      <data key="d9">Changing computing expectations</data>
+    </node>
+    <node id="DOC:DOC031">
+      <data key="d0">document</data>
+      <data key="d6">DOC031</data>
+      <data key="d7">2024-04-08</data>
+      <data key="d8">A meaningful portion of former A24 shoppers now prefer A25, according to simulated retail commentary.</data>
+      <data key="d9">Successor gains consideration</data>
+    </node>
+    <node id="DOC:DOC032">
+      <data key="d0">document</data>
+      <data key="d6">DOC032</data>
+      <data key="d7">2024-04-15</data>
+      <data key="d8">D24 is showing a mild decline in technological relevance as wearable capabilities evolve.</data>
+      <data key="d9">Watch technology begins to age</data>
+    </node>
+    <node id="DOC:DOC033">
+      <data key="d0">document</data>
+      <data key="d6">DOC033</data>
+      <data key="d7">2024-04-18</data>
+      <data key="d8">The A24 hardware is showing a mild decline in relevance as newer device capabilities become more familiar to customers.</data>
+      <data key="d9">Ageing handset specifications</data>
+    </node>
+    <node id="DOC:DOC034">
+      <data key="d0">document</data>
+      <data key="d6">DOC034</data>
+      <data key="d7">2024-04-22</data>
+      <data key="d8">C25 is winning a moderate share of purchases that could otherwise have gone to C24.</data>
+      <data key="d9">Notebook demand shifts to successor</data>
+    </node>
+    <node id="DOC:DOC035">
+      <data key="d0">document</data>
+      <data key="d6">DOC035</data>
+      <data key="d7">2024-05-09</data>
+      <data key="d8">The C25 service guide shows where customers can find the device serial number.</data>
+      <data key="d9">Laptop serial number location</data>
+    </node>
+    <node id="DOC:DOC036">
+      <data key="d0">document</data>
+      <data key="d6">DOC036</data>
+      <data key="d7">2024-05-14</data>
+      <data key="d8">B25 continues to divert a moderate amount of demand that otherwise would have gone to B24.</data>
+      <data key="d9">Successor grows in purchase comparisons</data>
+    </node>
+    <node id="DOC:DOC037">
+      <data key="d0">document</data>
+      <data key="d6">DOC037</data>
+      <data key="d7">2024-05-21</data>
+      <data key="d8">The A25 guide explains how to configure accessibility options and pair a device with a wireless headset.</data>
+      <data key="d9">Handset setup instructions</data>
+    </node>
+    <node id="DOC:DOC038">
+      <data key="d0">document</data>
+      <data key="d6">DOC038</data>
+      <data key="d7">2024-05-30</data>
+      <data key="d8">D25 continues to redirect a moderate amount of potential D24 demand to the new generation.</data>
+      <data key="d9">Successor redirects wearable purchases</data>
+    </node>
+    <node id="DOC:DOC039">
+      <data key="d0">document</data>
+      <data key="d6">DOC039</data>
+      <data key="d7">2024-06-03</data>
+      <data key="d8">B25 collection orders will be handled at a separate counter; no demand implications are reported.</data>
+      <data key="d9">Tablet collection point</data>
+    </node>
+    <node id="DOC:DOC040">
+      <data key="d0">document</data>
+      <data key="d6">DOC040</data>
+      <data key="d7">2024-06-15</data>
+      <data key="d8">A25 continues to divert a moderate share of demand from A24, although price-sensitive buyers remain interested in the older handset.</data>
+      <data key="d9">Some buyers remain with older model</data>
+    </node>
+    <node id="DOC:DOC041">
+      <data key="d0">document</data>
+      <data key="d6">DOC041</data>
+      <data key="d7">2024-06-19</data>
+      <data key="d8">The D25 help page describes how to pair the watch with a compatible device.</data>
+      <data key="d9">Watch pairing assistance</data>
+    </node>
+    <node id="SIGNAL:A24:cannibalisation">
+      <data key="d0">lifecycle_signal</data>
+      <data key="d1">A24</data>
+      <data key="d10">cannibalisation</data>
+    </node>
+    <node id="SIGNAL:A24:obsolescence">
+      <data key="d0">lifecycle_signal</data>
+      <data key="d1">A24</data>
+      <data key="d10">obsolescence</data>
+    </node>
+    <edge source="SKU:A24" target="FAMILY:Smartphone A" id="BELONGS_TO">
+      <data key="d11">BELONGS_TO</data>
+    </edge>
+    <edge source="SKU:A24" target="SIGNAL:A24:cannibalisation" id="AFFECTED_BY">
+      <data key="d11">AFFECTED_BY</data>
+    </edge>
+    <edge source="SKU:A24" target="SIGNAL:A24:obsolescence" id="AFFECTED_BY">
+      <data key="d11">AFFECTED_BY</data>
+    </edge>
+    <edge source="SKU:A25" target="FAMILY:Smartphone A" id="BELONGS_TO">
+      <data key="d11">BELONGS_TO</data>
+    </edge>
+    <edge source="SKU:A25" target="SKU:A24" id="SUCCESSOR_OF">
+      <data key="d11">SUCCESSOR_OF</data>
+      <data key="d12">2024-01-01</data>
+    </edge>
+    <edge source="SKU:B24" target="FAMILY:Tablet B" id="BELONGS_TO">
+      <data key="d11">BELONGS_TO</data>
+    </edge>
+    <edge source="SKU:B25" target="FAMILY:Tablet B" id="BELONGS_TO">
+      <data key="d11">BELONGS_TO</data>
+    </edge>
+    <edge source="SKU:B25" target="SKU:B24" id="SUCCESSOR_OF">
+      <data key="d11">SUCCESSOR_OF</data>
+      <data key="d12">2024-01-01</data>
+    </edge>
+    <edge source="SKU:C24" target="FAMILY:Laptop C" id="BELONGS_TO">
+      <data key="d11">BELONGS_TO</data>
+    </edge>
+    <edge source="SKU:C25" target="FAMILY:Laptop C" id="BELONGS_TO">
+      <data key="d11">BELONGS_TO</data>
+    </edge>
+    <edge source="SKU:C25" target="SKU:C24" id="SUCCESSOR_OF">
+      <data key="d11">SUCCESSOR_OF</data>
+      <data key="d12">2024-01-01</data>
+    </edge>
+    <edge source="SKU:D24" target="FAMILY:Smartwatch D" id="BELONGS_TO">
+      <data key="d11">BELONGS_TO</data>
+    </edge>
+    <edge source="SKU:D25" target="FAMILY:Smartwatch D" id="BELONGS_TO">
+      <data key="d11">BELONGS_TO</data>
+    </edge>
+    <edge source="SKU:D25" target="SKU:D24" id="SUCCESSOR_OF">
+      <data key="d11">SUCCESSOR_OF</data>
+      <data key="d12">2024-01-01</data>
+    </edge>
+    <edge source="DOC:DOC001" target="SKU:A24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-01-01</data>
+    </edge>
+    <edge source="DOC:DOC002" target="SKU:B24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-01-01</data>
+    </edge>
+    <edge source="DOC:DOC003" target="SKU:C24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-01-01</data>
+    </edge>
+    <edge source="DOC:DOC004" target="SKU:D24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-01-01</data>
+    </edge>
+    <edge source="DOC:DOC005" target="SKU:C24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-02-20</data>
+    </edge>
+    <edge source="DOC:DOC006" target="SKU:A24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-03-08</data>
+    </edge>
+    <edge source="DOC:DOC007" target="SKU:B24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-04-12</data>
+    </edge>
+    <edge source="DOC:DOC008" target="SKU:D24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-05-10</data>
+    </edge>
+    <edge source="DOC:DOC009" target="SKU:A24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-10-16</data>
+    </edge>
+    <edge source="DOC:DOC010" target="SKU:C24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-10-30</data>
+    </edge>
+    <edge source="DOC:DOC011" target="SKU:B24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-11-02</data>
+    </edge>
+    <edge source="DOC:DOC012" target="SKU:D24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-11-13</data>
+    </edge>
+    <edge source="DOC:DOC013" target="SKU:A24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-12-11</data>
+    </edge>
+    <edge source="DOC:DOC013" target="SKU:A25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-12-11</data>
+    </edge>
+    <edge source="DOC:DOC014" target="SKU:B24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-12-14</data>
+    </edge>
+    <edge source="DOC:DOC014" target="SKU:B25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-12-14</data>
+    </edge>
+    <edge source="DOC:DOC015" target="SKU:C24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-12-18</data>
+    </edge>
+    <edge source="DOC:DOC015" target="SKU:C25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-12-18</data>
+    </edge>
+    <edge source="DOC:DOC016" target="SKU:D24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-12-20</data>
+    </edge>
+    <edge source="DOC:DOC016" target="SKU:D25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2023-12-20</data>
+    </edge>
+    <edge source="DOC:DOC017" target="SKU:A24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-01-01</data>
+    </edge>
+    <edge source="DOC:DOC017" target="SKU:A25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-01-01</data>
+    </edge>
+    <edge source="DOC:DOC018" target="SKU:B24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-01-01</data>
+    </edge>
+    <edge source="DOC:DOC018" target="SKU:B25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-01-01</data>
+    </edge>
+    <edge source="DOC:DOC019" target="SKU:C24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-01-01</data>
+    </edge>
+    <edge source="DOC:DOC019" target="SKU:C25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-01-01</data>
+    </edge>
+    <edge source="DOC:DOC020" target="SKU:D24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-01-01</data>
+    </edge>
+    <edge source="DOC:DOC020" target="SKU:D25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-01-01</data>
+    </edge>
+    <edge source="DOC:DOC021" target="SKU:A24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-01-22</data>
+    </edge>
+    <edge source="DOC:DOC021" target="SKU:A25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-01-22</data>
+    </edge>
+    <edge source="DOC:DOC022" target="SKU:D24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-01-24</data>
+    </edge>
+    <edge source="DOC:DOC022" target="SKU:D25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-01-24</data>
+    </edge>
+    <edge source="DOC:DOC023" target="SKU:C24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-01-25</data>
+    </edge>
+    <edge source="DOC:DOC023" target="SKU:C25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-01-25</data>
+    </edge>
+    <edge source="DOC:DOC024" target="SKU:B24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-01-26</data>
+    </edge>
+    <edge source="DOC:DOC024" target="SKU:B25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-01-26</data>
+    </edge>
+    <edge source="DOC:DOC025" target="SKU:A24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-02-14</data>
+    </edge>
+    <edge source="DOC:DOC025" target="SKU:A25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-02-14</data>
+    </edge>
+    <edge source="DOC:DOC026" target="SKU:C24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-02-29</data>
+    </edge>
+    <edge source="DOC:DOC026" target="SKU:C25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-02-29</data>
+    </edge>
+    <edge source="DOC:DOC027" target="SKU:B24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-03-06</data>
+    </edge>
+    <edge source="DOC:DOC027" target="SKU:B25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-03-06</data>
+    </edge>
+    <edge source="DOC:DOC028" target="SKU:D24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-03-12</data>
+    </edge>
+    <edge source="DOC:DOC028" target="SKU:D25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-03-12</data>
+    </edge>
+    <edge source="DOC:DOC029" target="SKU:B24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-03-27</data>
+    </edge>
+    <edge source="DOC:DOC030" target="SKU:C24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-04-04</data>
+    </edge>
+    <edge source="DOC:DOC031" target="SKU:A24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-04-08</data>
+    </edge>
+    <edge source="DOC:DOC031" target="SKU:A25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-04-08</data>
+    </edge>
+    <edge source="DOC:DOC032" target="SKU:D24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-04-15</data>
+    </edge>
+    <edge source="DOC:DOC033" target="SKU:A24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-04-18</data>
+    </edge>
+    <edge source="DOC:DOC034" target="SKU:C24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-04-22</data>
+    </edge>
+    <edge source="DOC:DOC034" target="SKU:C25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-04-22</data>
+    </edge>
+    <edge source="DOC:DOC035" target="SKU:C25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-05-09</data>
+    </edge>
+    <edge source="DOC:DOC036" target="SKU:B24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-05-14</data>
+    </edge>
+    <edge source="DOC:DOC036" target="SKU:B25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-05-14</data>
+    </edge>
+    <edge source="DOC:DOC037" target="SKU:A25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-05-21</data>
+    </edge>
+    <edge source="DOC:DOC038" target="SKU:D24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-05-30</data>
+    </edge>
+    <edge source="DOC:DOC038" target="SKU:D25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-05-30</data>
+    </edge>
+    <edge source="DOC:DOC039" target="SKU:B25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-06-03</data>
+    </edge>
+    <edge source="DOC:DOC040" target="SKU:A24" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-06-15</data>
+    </edge>
+    <edge source="DOC:DOC040" target="SKU:A25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-06-15</data>
+    </edge>
+    <edge source="DOC:DOC041" target="SKU:D25" id="MENTIONS">
+      <data key="d11">MENTIONS</data>
+      <data key="d13">2024-06-19</data>
+    </edge>
+    <edge source="SIGNAL:A24:cannibalisation" target="DOC:DOC021" id="SUPPORTED_BY:2024-06-30">
+      <data key="d11">SUPPORTED_BY</data>
+      <data key="d13">2024-01-22</data>
+      <data key="d14">2024-06-30</data>
+      <data key="d15">Retail observers report that A25 is drawing a meaningful share of demand away from A24.</data>
+      <data key="d16">0.5</data>
+    </edge>
+    <edge source="SIGNAL:A24:cannibalisation" target="DOC:DOC031" id="SUPPORTED_BY:2024-06-30">
+      <data key="d11">SUPPORTED_BY</data>
+      <data key="d13">2024-04-08</data>
+      <data key="d14">2024-06-30</data>
+      <data key="d15">A meaningful portion of former A24 shoppers now prefer A25, according to simulated retail commentary.</data>
+      <data key="d16">0.5</data>
+    </edge>
+    <edge source="SIGNAL:A24:cannibalisation" target="DOC:DOC040" id="SUPPORTED_BY:2024-06-30">
+      <data key="d11">SUPPORTED_BY</data>
+      <data key="d13">2024-06-15</data>
+      <data key="d14">2024-06-30</data>
+      <data key="d15">A25 continues to divert a moderate share of demand from A24, although price-sensitive buyers remain interested in the older handset.</data>
+      <data key="d16">0.5</data>
+    </edge>
+    <edge source="SIGNAL:A24:obsolescence" target="DOC:DOC033" id="SUPPORTED_BY:2024-06-30">
+      <data key="d11">SUPPORTED_BY</data>
+      <data key="d13">2024-04-18</data>
+      <data key="d14">2024-06-30</data>
+      <data key="d15">The A24 hardware is showing a mild decline in relevance as newer device capabilities become more familiar to customers.</data>
+      <data key="d16">0.25</data>
+    </edge>
+  </graph>
+</graphml>

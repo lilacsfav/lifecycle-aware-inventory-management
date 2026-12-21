@@ -1,0 +1,101 @@
+document_id,publication_date,source_type,title,content,is_synthetic
+DOC001,2023-01-01,product announcement,A24 enters the smartphone range,A24 is now available in the simulated smartphone portfolio; the announcement lists no demand forecast or lifecycle risk.,True
+DOC002,2023-01-01,product announcement,B24 joins the tablet portfolio,B24 is now introduced to the simulated tablet range; the release notice provides no forecast of future demand.,True
+DOC003,2023-01-01,product announcement,C24 launch announcement,C24 is now part of the simulated laptop catalogue; no substitution or technology-age risk is described.,True
+DOC004,2023-01-01,product announcement,D24 appears in wearable catalogue,"D24 is introduced in the simulated smartwatch range, with no estimate of its subsequent market performance.",True
+DOC005,2023-02-20,product guide,Laptop keyboard instructions,The C24 guide explains keyboard shortcuts and how to adjust screen brightness.,True
+DOC006,2023-03-08,retail notice,Display arrangement revised,The A24 display shelf is being moved closer to the checkout area; the notice reports no customer preference changes.,True
+DOC007,2023-04-12,product guide,Tablet charging guide,The B24 charging guide describes the connector and how to check battery status.,True
+DOC008,2023-05-10,product guide,Watch strap adjustment,The D24 guide describes how to adjust the strap for a comfortable fit.,True
+DOC009,2023-10-16,market report,Interest in the established handset,"A24 remains a regularly stocked handset, though some shoppers describe its specifications as less appealing than newer technology.",True
+DOC010,2023-10-30,technology report,Laptop specifications begin to age,C24 specifications show a mild loss of appeal among shoppers interested in newer computing technology.,True
+DOC011,2023-11-02,market report,Tablet feature expectations,"A few shoppers consider B24 less modern than alternative technology, suggesting a weak age-related demand effect.",True
+DOC012,2023-11-13,technology report,Wearable expectations evolve,"Some customers regard the D24 feature set as less modern, suggesting weak age-related pressure on demand.",True
+DOC013,2023-12-11,product announcement,A25 preview signals future substitution,"A25 is scheduled for a January release, and retail commentary anticipates that some prospective A24 buyers may switch to the successor.",True
+DOC014,2023-12-14,product announcement,Upcoming B25 tablet preview,"The B25 tablet is planned for January, with observers anticipating that some customers who would buy B24 may instead wait for the newer model.",True
+DOC015,2023-12-18,product announcement,C25 notebook release preview,"The planned January launch of C25 may redirect some demand from C24, although the size of any effect is not yet known.",True
+DOC016,2023-12-20,product announcement,D25 wearable launch preview,"D25 is expected in January, and the announcement suggests that some customers considering D24 could switch to the successor.",True
+DOC017,2024-01-01,product announcement,A25 officially launches,"A25 has entered the smartphone range, and the announcement expects customers comparing both generations to redirect some potential A24 purchases toward A25.",True
+DOC018,2024-01-01,product announcement,B25 becomes available,"B25 is officially introduced, with the release commentary expecting some buyers to choose it in place of B24.",True
+DOC019,2024-01-01,product announcement,C25 enters the laptop range,"The release of C25 is announced today, and market commentary anticipates substitution away from C24 without quantifying the effect.",True
+DOC020,2024-01-01,product announcement,D25 smartwatch released,"The new D25 is officially available, and observers anticipate that some existing D24 purchase interest will migrate to D25.",True
+DOC021,2024-01-22,market report,Successor attracts buyers,Retail observers report that A25 is drawing a meaningful share of demand away from A24.,True
+DOC022,2024-01-24,market report,Updated wearable attracts existing shoppers,"D25 is drawing a meaningful portion of demand away from D24, producing moderate substitution.",True
+DOC023,2024-01-25,retail report,Laptop customers consider successor,C25 is drawing a meaningful share of potential C24 demand toward the newer generation.,True
+DOC024,2024-01-26,market report,Tablet successor draws attention,"B25 is taking a meaningful share of potential B24 purchases, suggesting moderate cannibalisation.",True
+DOC025,2024-02-14,retail report,Buyers compare handset generations,"Customers increasingly choose A25 over A24, producing a moderate substitution effect on the older handset.",True
+DOC026,2024-02-29,market report,Comparison purchases favour C25,Retail observers identify moderate substitution from C24 to C25 when prospective buyers compare the generation options.,True
+DOC027,2024-03-06,retail report,Tablet shoppers favour updated model,Retail staff report a moderate shift from B24 to B25 when buyers compare the two generations.,True
+DOC028,2024-03-12,retail report,Watch comparison favours successor,A moderate share of customers considering D24 now select D25 instead.,True
+DOC029,2024-03-27,technology report,Tablet capabilities evolve,"B24 is beginning to look dated to some customers, creating a mild loss of product appeal.",True
+DOC030,2024-04-04,market report,Changing computing expectations,"A small group of buyers finds C24 less suited to evolving technology requirements, suggesting weak obsolescence pressure.",True
+DOC031,2024-04-08,market report,Successor gains consideration,"A meaningful portion of former A24 shoppers now prefer A25, according to simulated retail commentary.",True
+DOC032,2024-04-15,market report,Watch technology begins to age,D24 is showing a mild decline in technological relevance as wearable capabilities evolve.,True
+DOC033,2024-04-18,technology report,Ageing handset specifications,The A24 hardware is showing a mild decline in relevance as newer device capabilities become more familiar to customers.,True
+DOC034,2024-04-22,retail report,Notebook demand shifts to successor,C25 is winning a moderate share of purchases that could otherwise have gone to C24.,True
+DOC035,2024-05-09,service notice,Laptop serial number location,The C25 service guide shows where customers can find the device serial number.,True
+DOC036,2024-05-14,market report,Successor grows in purchase comparisons,B25 continues to divert a moderate amount of demand that otherwise would have gone to B24.,True
+DOC037,2024-05-21,product guide,Handset setup instructions,The A25 guide explains how to configure accessibility options and pair a device with a wireless headset.,True
+DOC038,2024-05-30,market report,Successor redirects wearable purchases,D25 continues to redirect a moderate amount of potential D24 demand to the new generation.,True
+DOC039,2024-06-03,retail notice,Tablet collection point,B25 collection orders will be handled at a separate counter; no demand implications are reported.,True
+DOC040,2024-06-15,retail report,Some buyers remain with older model,"A25 continues to divert a moderate share of demand from A24, although price-sensitive buyers remain interested in the older handset.",True
+DOC041,2024-06-19,service notice,Watch pairing assistance,The D25 help page describes how to pair the watch with a compatible device.,True
+DOC042,2024-07-03,market report,Earlier model retains value shoppers,"C24 attracts value-oriented shoppers, but C25 continues to divert a moderate portion of its potential demand.",True
+DOC043,2024-07-09,retail report,Older handset loses attention,Retail observers describe a moderate decline in interest in A24 because its technology is becoming dated.,True
+DOC044,2024-07-16,retail report,Older tablet faces changing requirements,B24 faces a moderate decline in technological relevance as consumer expectations for tablet capabilities increase.,True
+DOC045,2024-07-18,retail report,Earlier wearable keeps some buyers,"D24 continues to attract budget shoppers, although D25 moderately cannibalises its potential demand.",True
+DOC046,2024-07-25,technology report,Older notebook relevance declines,The ageing technology of C24 is creating a moderate disadvantage in customer purchase consideration.,True
+DOC047,2024-07-29,retail report,Older wearable loses some appeal,D24 faces moderate demand pressure from its ageing technology rather than a documented end-of-support event.,True
+DOC048,2024-07-30,retail report,Earlier tablet retains budget audience,"The B24 budget segment survives, but B25 is moderately cannibalising its wider customer base.",True
+DOC049,2024-08-19,market report,Mixed handset preference accounts,"One retailer says A25 is diverting A24 buyers, while another reports no clear substitution; the evidence is inconclusive.",True
+DOC050,2024-08-28,market report,Laptop reports disagree on substitution,"One simulated retailer sees C25 replacing C24 purchases, but another sees no material change; the substitution effect is unresolved.",True
+DOC051,2024-09-05,market report,Mixed wearable generation reports,"One outlet reports D25 diverting D24 buyers, while another finds no noticeable substitution; the net effect is uncertain.",True
+DOC052,2024-09-11,market report,Handset comparison shifts demand,A moderate shift in purchasing preferences from A24 toward A25 is reported in the simulated handset market.,True
+DOC053,2024-09-19,retail report,Overlapping notebook buyers,Demand for C24 is moderately reduced by buyers choosing the C25 successor.,True
+DOC054,2024-09-24,market report,Mixed tablet buying preferences,"Some stores report B25 replacing B24 purchases, while others see unchanged buyer preferences; no overall direction is established.",True
+DOC055,2024-10-09,market report,Tablet replacement preference,"Observers report meaningful, moderate substitution of B25 for B24 without suggesting complete displacement.",True
+DOC056,2024-10-15,market report,Watch portfolio shifts toward new model,Retail commentary indicates moderate substitution of D25 for D24.,True
+DOC057,2024-10-23,market report,Technology expectations shift,"Shoppers increasingly regard A24 features as dated, creating a moderate risk of reduced demand for the model.",True
+DOC058,2024-10-28,retail report,Notebook stock ageing concern,Retail commentary identifies moderate obsolescence exposure for C24 because the model's specifications are becoming dated.,True
+DOC059,2024-11-08,market report,Tablet ageing becomes visible,Observers describe a moderate risk of weaker demand for B24 as its specifications age.,True
+DOC060,2024-11-21,technology report,Wearable feature expectations rise,The older D24 feature set is moderately reducing its market attractiveness.,True
+DOC061,2025-01-20,retail report,Successor consolidates appeal,A25 is still replacing A24 in a meaningful share of customer purchase decisions; the substitution effect remains moderate.,True
+DOC062,2025-01-28,market report,Newer laptop maintains preference,C25 continues to replace C24 in a meaningful but not complete share of purchase decisions.,True
+DOC063,2025-01-29,service notice,Tablet invoice formatting,B24 invoices now display the item reference on a separate line.,True
+DOC064,2025-02-03,market report,Computing needs evolve,C24 remains useful but suffers a moderate loss of appeal as expectations for computing capability rise.,True
+DOC065,2025-02-06,retail report,Successor remains preferred by overlapping buyers,D25 continues to capture a moderate portion of purchases that might otherwise have gone to D24.,True
+DOC066,2025-02-11,retail report,Newer tablet chosen over earlier model,A moderate portion of B24 purchase intentions is being redirected to B25.,True
+DOC067,2025-02-17,technology report,Age-related sales headwinds,A24 faces a moderate decline in consumer appeal as expectations for smartphone capabilities evolve.,True
+DOC068,2025-02-19,market report,Watch relevance under pressure,"D24 remains functional, but observers see a moderate loss of appeal as wearable technology expectations rise.",True
+DOC069,2025-02-25,technology report,Legacy tablet features under scrutiny,The ageing features of B24 are moderately reducing its attractiveness for shoppers seeking more current technology.,True
+DOC070,2025-03-04,service notice,Accessory packaging update,The A24 accessory packaging has a revised barcode position; no sales or lifecycle information is provided.,True
+DOC071,2025-03-18,retail notice,Laptop receipt procedure,The C24 returns desk requires an original receipt when checking order details.,True
+DOC072,2025-03-26,retail notice,Watch packaging label,The D24 packaging label has been reformatted to display the item identifier more clearly.,True
+DOC073,2025-05-06,retail report,Older handset inventory exposure,Retail commentary identifies a moderate risk that ageing A24 technology will make stock harder to sell at existing prices.,True
+DOC074,2025-05-13,retail report,Ageing wearable inventory concern,The dated capabilities of D24 create a moderate risk that remaining units will sell more slowly.,True
+DOC075,2025-05-19,retail report,Age-related inventory concern,Retail observers identify moderate obsolescence exposure for unsold B24 stock because its technology is ageing.,True
+DOC076,2025-05-27,technology report,Legacy laptop at a disadvantage,Observers report moderate age-related demand pressure on C24 as its technology becomes less current.,True
+DOC077,2025-06-09,market report,Legacy demand persists despite substitution,"A24 retains a customer segment, but A25 continues to take a moderate portion of its potential demand.",True
+DOC078,2025-06-16,retail report,Successor competes for existing buyers,Retail observations suggest moderate ongoing substitution from C24 toward C25.,True
+DOC079,2025-06-24,market report,Tablet portfolio demand shifts,B25 remains a moderate source of lost potential sales for B24 as customers select the successor.,True
+DOC080,2025-06-30,market report,Wearable demand overlap,A moderate portion of D24 purchase interest is redirected toward D25 in the simulated retail environment.,True
+DOC081,2025-07-09,technology report,Laptop relevance remains disputed,"Reviewers disagree over whether C24's ageing specifications reduce its appeal, and no net demand impact is established.",True
+DOC082,2025-07-14,technology report,Disagreement over handset relevance,"Some observers call A24 technologically dated, but others say its features remain sufficient for their customers; the net impact is unclear.",True
+DOC083,2025-07-22,technology report,Conflicting tablet relevance assessments,"One review describes B24 as outdated, while another finds it competitive for basic tasks; the effect on demand remains uncertain.",True
+DOC084,2025-07-30,technology report,Wearable relevance opinions differ,"Some observers describe D24 features as dated, while others report continued satisfaction; the net technology-related demand effect is unclear.",True
+DOC085,2025-08-05,retail report,Older laptop may be harder to sell,The dated capabilities of C24 generate a moderate risk of slower stock turnover.,True
+DOC086,2025-08-12,technology report,Established model loses relevance,The A24 is increasingly perceived as dated; observers identify a moderate obsolescence risk rather than a confirmed withdrawal.,True
+DOC087,2025-08-20,technology report,Legacy wearable faces technology gap,D24 is experiencing moderate obsolescence pressure as its technology becomes less contemporary.,True
+DOC088,2025-08-27,market report,Older tablet remains a niche choice,"B24 still meets basic needs, but its dated capabilities are causing a moderate loss of broad consumer appeal.",True
+DOC089,2025-09-02,product guide,Laptop power settings,The C25 guide describes how users can adjust sleep settings.,True
+DOC090,2025-09-15,product guide,Tablet screen orientation,The B25 user guide describes how to rotate the display and lock its orientation.,True
+DOC091,2025-09-22,retail notice,Store collection instructions,Customers collecting A25 orders should show an order reference at the service counter.,True
+DOC092,2025-09-29,product guide,Watch display preferences,The D25 guide explains how to select a display layout and adjust notifications.,True
+DOC093,2025-10-02,retail report,Generation preference remains unequal,Retail reviewers indicate moderate ongoing demand substitution from A24 to A25.,True
+DOC094,2025-10-13,market report,Generation overlap persists,The newer C25 remains a moderate source of lost potential demand for C24.,True
+DOC095,2025-10-21,retail report,Demand overlap continues,"B24 and B25 continue to overlap in target buyers, with moderate substitution favouring B25.",True
+DOC096,2025-10-30,retail report,Ongoing wearable substitution,"D24 retains some sales opportunities, but D25 continues to exert moderate cannibalisation pressure.",True
+DOC097,2025-11-19,market report,Legacy handset appeal weakens,"A24 has a moderate technology-related demand disadvantage, although a segment of shoppers still considers it adequate.",True
+DOC098,2025-11-26,market report,Legacy computing model loses relevance,"C24 faces a moderate technology-driven decline in market appeal, though its practical usefulness has not disappeared.",True
+DOC099,2025-12-02,technology report,Tablet relevance continues to fade,A moderate technology-driven decline in B24 demand is reported; no formal end-of-support date is given.,True
+DOC100,2025-12-08,market report,Older watch loses broad relevance,D24 retains a niche audience but shows a moderate technology-related decline in broader market appeal.,True

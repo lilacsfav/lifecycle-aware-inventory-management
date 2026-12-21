@@ -1,0 +1,6 @@
+document_id,affected_sku,related_sku,signal_type,impact_direction,signal_strength,evidence,valid_document_id,evidence_verified,target_sku,decision_date
+DOC001,A24,,none,neutral,unknown,A24 is now available in the simulated smartphone portfolio; the announcement lists no demand forecast or lifecycle risk.,True,True,A24,2024-06-30
+DOC021,A24,A25,cannibalisation,negative,moderate,Retail observers report that A25 is drawing a meaningful share of demand away from A24.,True,True,A24,2024-06-30
+DOC031,A24,A25,cannibalisation,negative,moderate,"A meaningful portion of former A24 shoppers now prefer A25, according to simulated retail commentary.",True,True,A24,2024-06-30
+DOC033,A24,,obsolescence,negative,weak,The A24 hardware is showing a mild decline in relevance as newer device capabilities become more familiar to customers.,True,True,A24,2024-06-30
+DOC040,A24,A25,cannibalisation,negative,moderate,"A25 continues to divert a moderate share of demand from A24, although price-sensitive buyers remain interested in the older handset.",True,True,A24,2024-06-30
